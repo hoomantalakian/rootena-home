@@ -1,10 +1,15 @@
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import PitchDeck from "./components/PitchDeck";
+import CTA from "./components/CTA";
 
 export default function Home() {
 	return (
-		<div className="text">
-			<main className="">
-
-      </main>
-		</div>
+		<main>
+			<Hero />
+			<Features />
+			<PitchDeck />
+			<CTA />
+		</main>
 	);
 }
